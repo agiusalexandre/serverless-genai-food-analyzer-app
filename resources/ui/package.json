@@ -10,17 +10,17 @@
     "lint": "eslint . --ignore-path .gitignore --ext ts,tsx,js"
   },
   "dependencies": {
-    "@aws-amplify/ui-react": "^6.1.9",
-    "@aws-sdk/credential-provider-cognito-identity": "^3.490.0",
+    "@aws-amplify/ui-react": "^6.15.4",
+    "@aws-sdk/credential-provider-cognito-identity": "^3.972.31",
     "@cloudscape-design/components": "^3.0.521",
     "@cloudscape-design/design-tokens": "^3.0.34",
     "@cloudscape-design/global-styles": "^1.0.23",
-    "aws-amplify": "^6.2.0",
+    "aws-amplify": "^6.17.0",
     "jquery": "^3.5.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-markdown": "^9.0.1",
-    "react-router-dom": "^6.22.0",
+    "react-router-dom": "^6.30.3",
     "react-textarea-autosize": "^8.5.3",
     "react-webcam": "^7.2.0",
     "remark-gfm": "^4.0.0",
@@ -33,11 +33,11 @@
     "@types/react-dom": "^18.2.19",
     "@typescript-eslint/eslint-plugin": "^6.21.0",
     "@typescript-eslint/parser": "^6.21.0",
-    "@vitejs/plugin-react": "^4.2.1",
+    "@vitejs/plugin-react": "^4.7.0",
     "eslint": "^8.26.0",
     "html5-qrcode": "^2.3.8",
     "sass": "^1.71.1",
     "typescript": "^5.3.3",
-    "vite": "^5.0.12"
+    "vite": "^8.0.12"
   }
 }
